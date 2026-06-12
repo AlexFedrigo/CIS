@@ -1,0 +1,4 @@
+low_fuse=0xFF
+high_fuse=0xDE
+extended_fuse=0xFD
+lock_bits=0xCF
